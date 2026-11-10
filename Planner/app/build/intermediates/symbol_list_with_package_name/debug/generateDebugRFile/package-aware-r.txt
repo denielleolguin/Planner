@@ -1,0 +1,15 @@
+com.example.planner
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id calendar
+id date_view
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base_Theme_Planner
+style Theme_Planner
+xml backup_rules
+xml data_extraction_rules
