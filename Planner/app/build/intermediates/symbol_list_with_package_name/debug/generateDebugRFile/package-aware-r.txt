@@ -9,7 +9,13 @@ id btnCalendar
 id calendar
 id date_view
 id fragmentContainerView
+id frameLayout
+id frameLayout2
+id textView
+id textView2
 layout activity_main
+layout fragment_assignments
+layout fragment_calculator
 layout fragment_calendar
 mipmap ic_launcher
 mipmap ic_launcher_round

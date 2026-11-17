@@ -8,7 +8,13 @@ int id btnCalendar 0x0
 int id calendar 0x0
 int id date_view 0x0
 int id fragmentContainerView 0x0
+int id frameLayout 0x0
+int id frameLayout2 0x0
+int id textView 0x0
+int id textView2 0x0
 int layout activity_main 0x0
+int layout fragment_assignments 0x0
+int layout fragment_calculator 0x0
 int layout fragment_calendar 0x0
 int mipmap ic_launcher 0x0
 int mipmap ic_launcher_round 0x0
