@@ -2,6 +2,7 @@ package com.example.planner;
 
 import android.os.Bundle;
 import android.widget.CalendarView;
+import android.widget.ListView;
 import android.widget.TextView;
 import androidx.fragment.app.Fragment;
 
@@ -76,12 +77,15 @@ public class CalendarFragment extends Fragment {
 
         CalendarView calendar = view1.findViewById(R.id.calendar);
         TextView dateView = view1.findViewById(R.id.date_view);
+        ListView assignView = view1.findViewById(R.id.assignmentList);
 
         calendar.setOnDateChangeListener(new CalendarView.OnDateChangeListener() {
             @Override
             public void onSelectedDayChange(CalendarView view, int year, int month, int dayOfMonth) {
                 String date = dayOfMonth + "-" + (month + 1) + "-" + year;
                 dateView.setText(date);
+
+
             }
         });
 
