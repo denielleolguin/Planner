@@ -7,6 +7,9 @@ import androidx.fragment.app.Fragment;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.Button;
+import android.widget.TextView;
 
 /**
  * A simple {@link Fragment} subclass.
@@ -59,6 +62,36 @@ public class CalculatorFragment extends Fragment {
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
         // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_calculator, container, false);
+        View gradecalculator = inflater.inflate(R.layout.fragment_calculator, container, false);
+        EditText DesiredGrade = gradecalculator.findViewById(R.id.DesiredGradeDecimal);
+        EditText GradeWeight = gradecalculator.findViewById(R.id.GradeWeight);
+        EditText CurrentGrade = gradecalculator.findViewById(R.id.CurrentGradeDecimal);
+        TextView NeededGrade = gradecalculator.findViewById(R.id.GradeCalculation);
+        Button confirmgradecalc = gradecalculator.findViewById(R.id.confirmationbutton);
+        confirmgradecalc.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String desirestring = DesiredGrade.getText().toString();
+                float desire = Float.parseFloat(desirestring);
+                if (desirestring.isEmpty()){
+                    desire = 0;
+                }
+                String currentstring = CurrentGrade.getText().toString();
+                float current = Float.parseFloat(currentstring);
+                if (currentstring.isEmpty()){
+                    current = 0;
+                }
+                String weightstring = GradeWeight.getText().toString();
+                float weight = Float.parseFloat(weightstring);
+                if (weightstring.isEmpty()){
+                    weight = 0;
+                }
+                //I'll fix the calculations to be a lot better currently it can calculate it's just garbage at it.
+                float calculation = (desire/current)*weight;
+                String finalStatement = "Needed Grade: " + calculation;
+                NeededGrade.setText(finalStatement);
+            }
+        });
+        return gradecalculator;
     }
 }
