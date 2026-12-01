@@ -2,57 +2,38 @@ package com.example.planner;
 
 import android.os.Bundle;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
+import androidx.lifecycle.ViewModelProvider;
 
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ArrayAdapter;
+import android.widget.ListView;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link AssignmentsFragment#newInstance} factory method to
- * create an instance of this fragment.
- */
+import java.util.ArrayList;
+import java.util.List;
+
+
 public class AssignmentsFragment extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
+    private SharedViewModel viewModel;
+    private ListView assignView;
+    private List<Item> list = new ArrayList<>();
+    private ArrayAdapter<Item> adapter;
 
-    // TODO: Rename and change types of parameters
-    private String mParam1;
-    private String mParam2;
 
     public AssignmentsFragment() {
         // Required empty public constructor
     }
 
-    /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment AssignmentsFragment.
-     */
-    // TODO: Rename and change types and number of parameters
-    public static AssignmentsFragment newInstance(String param1, String param2) {
-        AssignmentsFragment fragment = new AssignmentsFragment();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
-    }
+
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
-        }
     }
 
     @Override
@@ -60,5 +41,35 @@ public class AssignmentsFragment extends Fragment {
                              Bundle savedInstanceState) {
         // Inflate the layout for this fragment
         return inflater.inflate(R.layout.fragment_assignments, container, false);
+    }
+
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState){
+        super.onViewCreated(view, savedInstanceState);
+        assignView = view.findViewById(R.id.assignmentList);
+        adapter = new ArrayAdapter<>(requireContext(), android.R.layout.simple_list_item_1, list);
+        assignView.setAdapter(adapter);
+
+        viewModel = new ViewModelProvider(requireActivity()).get(SharedViewModel.class);
+
+        // Test sample data if empty
+        if (viewModel.getItemList().getValue() == null || viewModel.getItemList().getValue().isEmpty()) {
+            List<Item> testData = new ArrayList<>();
+            testData.add(new Item("chemistry", "exam", "master", 86, "2027-01-30"));
+            testData.add(new Item("mathematics", "homework", "intermediate", 55, "2027-02-14"));
+            testData.add(new Item("english", "exam", "beginner", 99, "2027-03-30"));
+            testData.add(new Item("comp380", "exam", "advanced", 76, "2027-01-04"));
+            testData.add(new Item("chemistry", "homework", "master", 13, "2027-02-12"));
+            viewModel.setItemList(testData);
+            viewModel.prioritySort();
+        }
+
+        // Observe list changes
+        viewModel.getItemList().observe(getViewLifecycleOwner(), items -> {
+            list.clear();
+            list.addAll(items);
+            adapter.notifyDataSetChanged();
+        });
+
     }
 }

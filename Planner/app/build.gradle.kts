@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.planner"
-        minSdk = 24
+        minSdk = 34
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -40,6 +40,10 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
+    val lifecycleVersion = "2.11.1"
+    implementation("androidx.lifecycle:lifecycle-viewmodel:$lifecycleVersion")
+    implementation("androidx.lifecycle:lifecycle-livedata:$lifecycleVersion")
+
     val fragment_version = "1.9.1"
 
     // Java language implementation

@@ -6,7 +6,7 @@
 6
 7    <uses-sdk
 7-->INJECTED
-8        android:minSdkVersion="24"
+8        android:minSdkVersion="34"
 8-->INJECTED
 9        android:targetSdkVersion="37" />
 9-->INJECTED
@@ -23,60 +23,60 @@
 15-->[androidx.core:core:1.13.1] C:\Users\Storm\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:5:5-27:19
+17-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:5:5-27:19
 18        android:allowBackup="true"
-18-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:6:9-35
+18-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:6:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 19-->[androidx.core:core:1.13.1] C:\Users\Storm\.gradle\caches\9.6.0\transforms\ffb9e4b9c954fedfa7598bd19ac2b7ed\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 20        android:dataExtractionRules="@xml/data_extraction_rules"
-20-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:7:9-65
+20-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:7:9-65
 21        android:debuggable="true"
 22        android:extractNativeLibs="false"
 22-->INJECTED
 23        android:fullBackupContent="@xml/backup_rules"
-23-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:8:9-54
+23-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:8:9-54
 24        android:icon="@mipmap/ic_launcher"
-24-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:9:9-43
+24-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:9:9-43
 25        android:label="@string/app_name"
-25-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:10:9-41
+25-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:10:9-41
 26        android:roundIcon="@mipmap/ic_launcher_round"
-26-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:11:9-54
+26-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:11:9-54
 27        android:supportsRtl="true"
-27-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:12:9-35
+27-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:12:9-35
 28        android:testOnly="true"
 29        android:theme="@style/Theme.Planner" >
-29-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:13:9-45
+29-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:13:9-45
 30        <activity
-30-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:9-19:20
+30-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:9-19:20
 31            android:name="com.example.planner.LoginActivity"
-31-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:19-48
+31-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:19-48
 32            android:exported="true" >
-32-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:49-72
+32-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:14:49-72
 33            <intent-filter>
-33-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:15:13-18:29
+33-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:15:13-18:29
 34                <action android:name="android.intent.action.MAIN" />
-34-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:16:17-69
-34-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:16:25-66
+34-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:16:17-69
+34-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:16:25-66
 35
 36                <category android:name="android.intent.category.LAUNCHER" />
-36-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:17:17-77
-36-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:17:27-74
+36-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:17:17-77
+36-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:17:27-74
 37            </intent-filter>
 38        </activity>
 39        <activity
-39-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:9-84
+39-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:9-84
 40            android:name="com.example.planner.CreateAccountActivity"
-40-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:19-56
+40-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:19-56
 41            android:exported="false" />
-41-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:57-81
+41-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:21:57-81
 42        <activity
-42-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:22:9-26:20
+42-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:22:9-26:20
 43            android:name="com.example.planner.MainActivity"
-43-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:23:13-41
+43-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:23:13-41
 44            android:exported="true"
-44-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:24:13-36
+44-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:24:13-36
 45            android:windowSoftInputMode="adjustResize" >
-45-->C:\Users\Storm\StudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:25:13-55
+45-->C:\Users\Storm\AndroidStudioProjects\Planner\Planner\app\src\main\AndroidManifest.xml:25:13-55
 46        </activity>
 47
 48        <provider
@@ -94,11 +94,11 @@
 54                android:value="androidx.startup" />
 54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Storm\.gradle\caches\9.6.0\transforms\b43d55626585895595f4b87b01f60dfb\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
 55            <meta-data
-55-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c76ec5d148c976ce57ab1064cb701df9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+55-->[androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c67572740204fafaf2ed36d494bc9408\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:29:13-31:52
 56                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-56-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c76ec5d148c976ce57ab1064cb701df9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+56-->[androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c67572740204fafaf2ed36d494bc9408\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:30:17-78
 57                android:value="androidx.startup" />
-57-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c76ec5d148c976ce57ab1064cb701df9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+57-->[androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\Storm\.gradle\caches\9.6.0\transforms\c67572740204fafaf2ed36d494bc9408\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:31:17-49
 58            <meta-data
 58-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Storm\.gradle\caches\9.6.0\transforms\31de7ea377e6dc352ce434cfe4bd26cb\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
 59                android:name="androidx.profileinstaller.ProfileInstallerInitializer"

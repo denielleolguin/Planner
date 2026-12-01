@@ -7,12 +7,21 @@
     android:layout_height="match_parent"
     tools:context=".AssignmentsFragment">
 
+    <ListView
+        android:id="@+id/assignmentList"
+        android:layout_width="339dp"
+        android:layout_height="577dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="120dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
     <TextView
         android:id="@+id/textView"
         android:layout_width="120dp"
         android:layout_height="25dp"
-        android:layout_marginStart="140dp"
-        android:layout_marginTop="320dp"
+        android:layout_marginStart="144dp"
+        android:layout_marginTop="84dp"
         android:text="Assignments"
         android:textAlignment="center"
         android:textSize="20sp"
