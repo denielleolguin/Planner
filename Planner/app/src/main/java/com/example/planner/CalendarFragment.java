@@ -54,7 +54,13 @@ public class CalendarFragment extends Fragment {
         calendar.setOnDateChangeListener(new CalendarView.OnDateChangeListener() {
             @Override
             public void onSelectedDayChange(CalendarView view, int year, int month, int dayOfMonth) {
-                String date = year + "-" + (month + 1) + "-" + dayOfMonth;
+                String date = "";
+                if(dayOfMonth < 10){
+                    date += year + "-" + (month + 1) + "-0" + dayOfMonth;
+                }
+                else {
+                    date += year + "-" + (month + 1) + "-" + dayOfMonth;
+                }
                 dateView.setText(date);
 
                 List<Item> current = viewModel.getItemList().getValue();

@@ -55,6 +55,7 @@ public class AssignmentsFragment extends Fragment {
         // Test sample data if empty
         if (viewModel.getItemList().getValue() == null || viewModel.getItemList().getValue().isEmpty()) {
             List<Item> testData = new ArrayList<>();
+            testData.add(new Item("chemistry", "exam", "master", 86, "2026-12-02"));
             testData.add(new Item("chemistry", "exam", "master", 86, "2027-01-30"));
             testData.add(new Item("mathematics", "homework", "intermediate", 55, "2027-02-14"));
             testData.add(new Item("english", "exam", "beginner", 99, "2027-03-30"));
