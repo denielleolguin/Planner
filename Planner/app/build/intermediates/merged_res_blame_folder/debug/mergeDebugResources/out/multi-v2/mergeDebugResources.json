@@ -1062,23 +1062,6 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\Storm\\AndroidStudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\colors.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "57,100",
-                        "endColumns": "41,41",
-                        "endOffsets": "94,137"
-                    },
-                    "to": {
-                        "startLines": "640,959",
-                        "startColumns": "4,4",
-                        "startOffsets": "32798,56476",
-                        "endColumns": "41,41",
-                        "endOffsets": "32835,56513"
-                    }
-                },
-                {
                     "source": "C:\\Users\\Storm\\.gradle\\caches\\9.6.0\\transforms\\a868bc24d988721896be0eb1410e2c59\\transformed\\core-viewtree-1.0.0\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2",
@@ -1203,6 +1186,42 @@
                         "endLines": "506,1104,1105,1106,1114,1115,1116,1800,12596",
                         "endColumns": "55,58,47,55,74,75,71,65,24",
                         "endOffsets": "25672,66124,66172,66228,66914,66990,67062,120112,762421"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Storm\\StudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "2,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "102,329",
+                        "endLines": "5,7",
+                        "endColumns": "12,62",
+                        "endOffsets": "321,387"
+                    },
+                    "to": {
+                        "startLines": "2544,6518",
+                        "startColumns": "4,4",
+                        "startOffsets": "179031,457671",
+                        "endLines": "2547,6518",
+                        "endColumns": "12,61",
+                        "endOffsets": "179141,457728"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Storm\\StudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "57,100",
+                        "endColumns": "41,41",
+                        "endOffsets": "94,137"
+                    },
+                    "to": {
+                        "startLines": "640,959",
+                        "startColumns": "4,4",
+                        "startOffsets": "32798,56476",
+                        "endColumns": "41,41",
+                        "endOffsets": "32835,56513"
                     }
                 },
                 {
@@ -1350,6 +1369,23 @@
                     }
                 },
                 {
+                    "source": "C:\\Users\\Storm\\StudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,119",
+                        "endColumns": "44,69",
+                        "endOffsets": "56,184"
+                    },
+                    "to": {
+                        "startLines": "1968,1994",
+                        "startColumns": "4,4",
+                        "startOffsets": "130367,133167",
+                        "endColumns": "44,69",
+                        "endOffsets": "130407,133232"
+                    }
+                },
+                {
                     "source": "C:\\Users\\Storm\\.gradle\\caches\\9.6.0\\transforms\\bcb69579bc372983b6f143739d71bb31\\transformed\\drawerlayout-1.1.1\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5",
@@ -1366,42 +1402,6 @@
                         "endLines": "138,141,1053,11228",
                         "endColumns": "55,47,51,24",
                         "endOffsets": "7047,7203,62792,712276"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Storm\\AndroidStudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\strings.xml",
-                    "from": {
-                        "startLines": "1,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "17,122",
-                        "endColumns": "44,69",
-                        "endOffsets": "57,187"
-                    },
-                    "to": {
-                        "startLines": "1968,1994",
-                        "startColumns": "4,4",
-                        "startOffsets": "130367,133167",
-                        "endColumns": "44,69",
-                        "endOffsets": "130407,133232"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Storm\\AndroidStudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values\\themes.xml",
-                    "from": {
-                        "startLines": "2,7",
-                        "startColumns": "4,4",
-                        "startOffsets": "102,329",
-                        "endLines": "5,7",
-                        "endColumns": "12,62",
-                        "endOffsets": "321,387"
-                    },
-                    "to": {
-                        "startLines": "2544,6518",
-                        "startColumns": "4,4",
-                        "startOffsets": "179031,457671",
-                        "endLines": "2547,6518",
-                        "endColumns": "12,61",
-                        "endOffsets": "179141,457728"
                     }
                 },
                 {
@@ -5812,24 +5812,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\Storm\\.gradle\\caches\\9.6.0\\transforms\\dfebf7ca9c662ae0082dbe410b622eaf\\transformed\\material-1.10.0\\res\\values-night-v8\\values-night-v8.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,130,241,330,431,538,645,744,851,954,1042,1166,1268,1370,1486,1588,1702,1830,1946,2068,2204,2324,2458,2578,2690,2816,2933,3057,3187,3309,3447,3581,3697",
-                        "endColumns": "74,110,88,100,106,106,98,106,102,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
-                        "endOffsets": "125,236,325,426,533,640,739,846,949,1037,1161,1263,1365,1481,1583,1697,1825,1941,2063,2199,2319,2453,2573,2685,2811,2928,3052,3182,3304,3442,3576,3692,3812"
-                    },
-                    "to": {
-                        "startLines": "13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,39,40,41,42,43,44,45,46",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "802,877,988,1077,1178,1285,1392,1491,1598,1701,1789,1913,2015,2117,2233,2335,2449,2577,2693,2815,2951,3071,3205,3325,3437,3652,3769,3893,4023,4145,4283,4417,4533",
-                        "endColumns": "74,110,88,100,106,106,98,106,102,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
-                        "endOffsets": "872,983,1072,1173,1280,1387,1486,1593,1696,1784,1908,2010,2112,2228,2330,2444,2572,2688,2810,2946,3066,3200,3320,3432,3558,3764,3888,4018,4140,4278,4412,4528,4648"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\Storm\\AndroidStudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "source": "C:\\Users\\Storm\\StudioProjects\\Planner\\Planner\\app\\src\\main\\res\\values-night\\themes.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -5845,6 +5828,23 @@
                         "endLines": "5",
                         "endColumns": "12",
                         "endOffsets": "165"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Storm\\.gradle\\caches\\9.6.0\\transforms\\dfebf7ca9c662ae0082dbe410b622eaf\\transformed\\material-1.10.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,130,241,330,431,538,645,744,851,954,1042,1166,1268,1370,1486,1588,1702,1830,1946,2068,2204,2324,2458,2578,2690,2816,2933,3057,3187,3309,3447,3581,3697",
+                        "endColumns": "74,110,88,100,106,106,98,106,102,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
+                        "endOffsets": "125,236,325,426,533,640,739,846,949,1037,1161,1263,1365,1481,1583,1697,1825,1941,2063,2199,2319,2453,2573,2685,2811,2928,3052,3182,3304,3442,3576,3692,3812"
+                    },
+                    "to": {
+                        "startLines": "13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,39,40,41,42,43,44,45,46",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "802,877,988,1077,1178,1285,1392,1491,1598,1701,1789,1913,2015,2117,2233,2335,2449,2577,2693,2815,2951,3071,3205,3325,3437,3652,3769,3893,4023,4145,4283,4417,4533",
+                        "endColumns": "74,110,88,100,106,106,98,106,102,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
+                        "endOffsets": "872,983,1072,1173,1280,1387,1486,1593,1696,1784,1908,2010,2112,2228,2330,2444,2572,2688,2810,2946,3066,3200,3320,3432,3558,3764,3888,4018,4140,4278,4412,4528,4648"
                     }
                 }
             ]

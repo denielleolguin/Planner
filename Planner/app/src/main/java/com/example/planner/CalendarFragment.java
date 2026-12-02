@@ -47,19 +47,27 @@ public class CalendarFragment extends Fragment {
 
         adapter = new ArrayAdapter<>(requireContext(), android.R.layout.simple_list_item_1, list);
         perDayAdapter = new ArrayAdapter<>(requireContext(), android.R.layout.simple_list_item_1, perDay);
-        assignView.setAdapter(adapter);
+        assignView.setAdapter(perDayAdapter);
 
         viewModel = new ViewModelProvider(requireActivity()).get(SharedViewModel.class);
 
         calendar.setOnDateChangeListener(new CalendarView.OnDateChangeListener() {
             @Override
             public void onSelectedDayChange(CalendarView view, int year, int month, int dayOfMonth) {
-                String date = "";
+                String date;
                 if(dayOfMonth < 10){
-                    date += year + "-" + (month + 1) + "-0" + dayOfMonth;
+                    if(month < 9){
+                        date = year + "-0" + (month + 1) + "-0" + dayOfMonth;
+                    }
+                    else{
+                        date = year + "-" + (month + 1) + "-0" + dayOfMonth;
+                    }
+                }
+                else if(month < 9) {
+                    date = year + "-0" + (month + 1) + "-" + dayOfMonth;
                 }
                 else {
-                    date += year + "-" + (month + 1) + "-" + dayOfMonth;
+                    date = year + "-" + (month + 1) + "-" + dayOfMonth;
                 }
                 dateView.setText(date);
 

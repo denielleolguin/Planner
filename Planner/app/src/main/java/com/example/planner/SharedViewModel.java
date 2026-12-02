@@ -4,6 +4,7 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 import androidx.lifecycle.ViewModel;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 
@@ -32,6 +33,7 @@ public class SharedViewModel extends ViewModel {
         if(current != null) {
             List<Item> sorted = new ArrayList<>(current);
             sorted.sort(Comparator.comparing(Item::getPriority));
+            Collections.reverse(sorted);
             itemList.setValue(sorted);
         }
     }

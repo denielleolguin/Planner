@@ -36,7 +36,7 @@ public class Item
 
     public String toString()
     {
-        return subject + " " + assignment + " " + proficiency + " " + currentgrade + " " + date + " " + priority;
+        return subject + " " + assignment + ": " + proficiency + ", " + currentgrade + ", due " + date + " -- priority " + priority;
     }
 
     public static double priorityCalc(Item entry)

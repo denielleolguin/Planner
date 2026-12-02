@@ -9,22 +9,115 @@
 
     <ListView
         android:id="@+id/assignmentList"
-        android:layout_width="339dp"
-        android:layout_height="577dp"
+        android:layout_width="342dp"
+        android:layout_height="342dp"
         android:layout_marginStart="36dp"
-        android:layout_marginTop="120dp"
+        android:layout_marginTop="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="416dp"
+        android:text="Enter assignments here:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnCreate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="160dp"
+        android:layout_marginBottom="16dp"
+        android:text="Create"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/courseInput"
+        android:layout_width="141dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="135dp"
+        android:layout_marginTop="448dp"
+        android:hint="Course"
+        android:inputType="text"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/gradeInput"
+        android:layout_width="141dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="500dp"
+        android:hint="Current grade (0-100)"
+        android:inputType="number"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextDate"
+        android:layout_width="123dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="144dp"
+        android:layout_marginTop="624dp"
+        android:clickable="true"
+        android:ems="10"
+        android:hint="Due Date"
+        android:inputType="date"
+        android:textSize="14sp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
         android:id="@+id/textView"
-        android:layout_width="120dp"
-        android:layout_height="25dp"
-        android:layout_marginStart="144dp"
-        android:layout_marginTop="84dp"
-        android:text="Assignments"
-        android:textAlignment="center"
-        android:textSize="20sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="556dp"
+        android:text="Assignment Type:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Spinner
+        android:id="@+id/typeSpn"
+        android:layout_width="140dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="164dp"
+        android:layout_marginTop="556dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/textView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Spinner
+        android:id="@+id/proficiencySpn"
+        android:layout_width="140dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="218dp"
+        android:layout_marginTop="592dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="592dp"
+        android:text="Subject Proficiency:"
+        app:layout_constraintEnd_toStartOf="@+id/proficiencySpn"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>
