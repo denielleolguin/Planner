@@ -50,7 +50,7 @@ public class CalculatorFragment extends Fragment {
                 double weight = Float.parseFloat(weightstring);
                 String finalStatement;
                 //check why the app closes when all of the EditTexts are emptyf (desire = 0; current =0; weight = 0;) {finalStatement = "Please input data";}
-                double calculation = ((desire/current)/weight)*1000;
+                double calculation = ((desire-current)*((100-weight)*0.01)/weight)*100;
                 if (calculation > 100){finalStatement = "Not Possible";}
                 //calculation = current/desire * weight maybe?
                 else {finalStatement = "Needed Grade: " + calculation;}
